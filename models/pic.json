@@ -1,6 +1,6 @@
 {
-  "ver": 8,
-  "updated": "2026-11-25",
+  "ver": 9,
+  "updated": "2026-12-01",
   "note": "静态车辆立绘清单；file 相对 models/pic/ 目录。官方车模在前（按 AE 数字升序），第三方在后",
   "items": [
     {
@@ -67,6 +67,15 @@
       "note": "AE4 MAX2+ 黑色"
     },
     {
+      "id": "ae4max2plus-zh3500dt-2-gray",
+      "name": "AE4 MAX2+ ZH3500DT-2（灰）",
+      "file": "AE4-MAX2plus-ZH3500DT-2-gray.png",
+      "size": 368916,
+      "origin": "https://oss-cfmoto.zeehoev.com/uploads/zeeho-client-pc/media/1776241602738.png",
+      "note": "AE4 MAX2+ 灰色",
+      "ver": 1
+    },
+    {
       "id": "ae4pro-my25-zh1600dt-c-black",
       "name": "AE4 Pro MY25 ZH1600DT-C（黑）",
       "file": "AE4-Pro-MY25-ZH1600DT-C-black.png",
@@ -76,6 +85,24 @@
       "note": "AE4 Pro MY25 黑色"
     },
     {
+      "id": "ae4se-zh1600dt-a-white",
+      "name": "AE4 SE ZH1600DT-A（白）",
+      "file": "AE4-SE-ZH1600DT-A-white.png",
+      "size": 276781,
+      "origin": "https://oss-cfmoto.zeehoev.com/uploads/zeeho-client-pc/media/1759199913876.png",
+      "note": "AE4 SE 白色",
+      "ver": 1
+    },
+    {
+      "id": "ae4seplus-zh3500dt-4b-gray",
+      "name": "AE4 SE+升级版 ZH3500DT-4B（灰）",
+      "file": "AE4-SEplus-ZH3500DT-4B-gray.png",
+      "size": 235409,
+      "origin": "https://oss-cfmoto.zeehoev.com/uploads/zeeho-client-pc/media/1789632208321.png",
+      "note": "AE4 SE+ 灰色",
+      "ver": 1
+    },
+    {
       "id": "ae4iproplus-tdv0302z-silver",
       "name": "AE4i Pro+ TDV0302Z（银白）",
       "file": "AE4i-Proplus-TDV0302Z-silver.png",
@@ -83,6 +110,15 @@
       "ver": 1,
       "origin": "https://oss-cfmoto.zeehoev.com/uploads/zeeho-client-pc/media/1787203031170.png",
       "note": "AE4i Pro+ 银白"
+    },
+    {
+      "id": "ae4iproplus-tdv0302z-gray",
+      "name": "AE4i Pro+ TDV0302Z（深灰）",
+      "file": "AE4i-Proplus-TDV0302Z-gray.png",
+      "size": 281226,
+      "origin": "https://oss-cfmoto.zeehoev.com/uploads/zeeho-client-pc/media/1787203021177.png",
+      "note": "AE4i Pro+ 深灰",
+      "ver": 1
     },
     {
       "id": "ae5i-tdq0200z-silver",
@@ -121,6 +157,15 @@
       "note": "AE5i Pro 黑色"
     },
     {
+      "id": "ae5ipro-tdq0201z-white",
+      "name": "AE5i Pro TDQ0201Z（白）",
+      "file": "AE5i-Pro-TDQ0201Z-white.png",
+      "size": 241341,
+      "origin": "https://oss-cfmoto.zeehoev.com/uploads/zeeho-client-pc/media/1758172630857.png",
+      "note": "AE5i Pro 白色",
+      "ver": 1
+    },
+    {
       "id": "ae6-zh2500dt-a-silver-lime",
       "name": "AE6 ZH2500DT-A（银白/荧光绿）",
       "file": "AE6-ZH2500DT-A-silver-lime.png",
@@ -137,6 +182,15 @@
       "ver": 1,
       "origin": "https://oss-cfmoto.zeehoev.com/uploads/zeeho-client-pc/media/1785741547464.png",
       "note": "AE6 Pro 银灰"
+    },
+    {
+      "id": "ae7pro-zh3500dt-a-blue",
+      "name": "AE7 Pro ZH3500DT-A（浅蓝）",
+      "file": "AE7-Pro-ZH3500DT-A-blue.png",
+      "size": 241885,
+      "origin": "https://oss-cfmoto.zeehoev.com/uploads/zeeho-client-pc/media/1757672558098.png",
+      "note": "AE7 Pro 浅蓝",
+      "ver": 1
     },
     {
       "id": "ae8",
