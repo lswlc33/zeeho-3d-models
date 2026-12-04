@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="build" content="2026-12-05 02:56:06">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src http://192.168.0.1:10086/zeehomb-display/; base-uri 'none'; form-action 'none'">
+<title>AE5i 仪表设置</title>
+<style>:root{color-scheme:light dark;font:100%/1.6 system-ui,sans-serif}body{margin:0}main{max-width:34rem;margin:auto;padding:1.5rem}h1{margin:1.5rem 0 .75rem;font-size:clamp(1.6rem,5vw,2.25rem);line-height:1.2}button{min-height:2.75rem;padding:.5rem .85rem;border:1px solid;border-radius:.65rem;font:inherit}fieldset{margin:1.25rem 0 0;padding:1rem;border:1px solid GrayText;border-radius:.9rem}fieldset button{margin:.3rem .25rem .3rem 0}input{display:block;width:100%;margin:.6rem 0}</style>
+</head>
+<body>
+<main>
+  <a href="download.html">返回下载页</a>
+  <h1 id="meter-title">AE5i 仪表设置</h1>
+  <p>连接自己车辆的仪表 Wi‑Fi 后，点击下方按钮并按 Chrome 提示允许访问本地网络。</p>
+  <button id="meter-read" type="button">读取仪表设置</button>
+  <p id="meter-status" role="status"></p>
+  <fieldset id="meter-controls" hidden disabled>
+    <legend>表显设置</legend>
+    <button id="meter-speed" type="button"></button>
+    <button id="meter-count" type="button"></button>
+    <label for="meter-opacity">速度卡不透明度 <output id="meter-value" for="meter-opacity"></output></label>
+    <input id="meter-opacity" type="range" min="0" max="100" step="1">
+    <button id="meter-apply" type="button">应用透明度</button>
+  </fieldset>
+  <fieldset id="meter-audio" hidden disabled>
+    <legend>离线自定义音效</legend>
+    <label for="meter-slot">音效槽位</label>
+    <select id="meter-slot">
+      <option value="">请选择槽位</option>
+      <option value="1">0001</option><option value="2">0002</option><option value="3">0003</option>
+      <option value="4">0004</option><option value="5">0005</option>
+    </select>
+    <label for="meter-file">MP3 文件（最多 200KB）</label>
+    <input id="meter-file" type="file" accept=".mp3,audio/mpeg">
+    <button id="meter-send" type="button">下发音效</button>
+  </fieldset>
+  <fieldset id="meter-key" hidden disabled>
+    <legend>★ 自定义键</legend>
+    <label><input id="meter-key-enabled" type="checkbox" style="display:inline;width:auto"> 启用仪表手势</label>
+    <p>单击在双击窗口结束后触发。请先将原车自定义键设为「切换信息组」或「媒体静音」。</p>
+    <label>单击动作 <select id="meter-key-single"></select></label>
+    <label>双击动作 <select id="meter-key-double"></select></label>
+    <label>长按动作 <select id="meter-key-long"></select></label>
+    <label>双击窗口（毫秒）<input id="meter-key-gap" type="number" min="150" max="700" step="1"></label>
+    <label>长按阈值（毫秒）<input id="meter-key-hold" type="number" min="400" max="4000" step="1"></label>
+    <button id="meter-key-save" type="button">保存自定义键</button>
+  </fieldset>
+</main>
+<script id="meter-display-controller">
+(() => {
+  'use strict';
+  const el = id => document.getElementById(`meter-${id}`);
+  const audioOnly = window.location.hash === '#audio';
+  const read = el('read'), status = el('status'), controls = el('controls');
+  const speedButton = el('speed'), countButton = el('count'), apply = el('apply');
+  const opacity = el('opacity'), value = el('value');
+  const audio = el('audio'), slot = el('slot'), file = el('file'), send = el('send');
+  const key = el('key'), keyEnabled = el('key-enabled'), keySave = el('key-save');
+  const keyActions = ['single', 'double', 'long'].map(name => el(`key-${name}`));
+  const keyGap = el('key-gap'), keyHold = el('key-hold');
+  const actions = ['无操作', '切换信息组', '媒体音量静音', '降低媒体音量', '解速／限速表显切换'];
+  keyActions.forEach(select => { select.innerHTML = actions.map((label, i) => `<option value="${i}"${i === 4 ? ' disabled' : ''}>${label}</option>`).join(''); });
+  let keySettings = null;
+  let state = null, busy = false;
+  let version = null, audioFirmware = '';
+  if (audioOnly) {
+    document.title = el('title').textContent = '仪表离线音效';
+    read.textContent = '检测仪表音效';
+  }
+
+  function paint() {
+    read.disabled = busy;
+    controls.hidden = !state;
+    controls.disabled = busy || !state;
+    audio.hidden = !audioFirmware;
+    audio.disabled = busy || !audioFirmware;
+    key.hidden = keySettings === null;
+    key.disabled = busy || key.hidden;
+    keyActions.forEach(select => {
+      if (select.options?.[4]) select.options[4].disabled = version !== 'WS.2.04';
+    });
+    if (!state) return;
+    speedButton.textContent = state.actual ? '恢复原厂表显' : '显示实际轮速';
+    countButton.textContent = state.count === 1 ? '切换为双卡' : '切换为单卡';
+    const selected = Number(opacity.value);
+    value.textContent = `${selected}%`;
+    apply.disabled = busy || selected === state.opacity;
+  }
+
+  async function exchange(path, body) {
+    const response = await fetch(`http://192.168.0.1:10086/zeehomb-display/${path}`, {
+      method: 'POST', body, mode: 'cors', cache: 'no-store', redirect: 'error',
+      credentials: 'omit', referrerPolicy: 'no-referrer', targetAddressSpace: 'local',
+      headers: { 'X-Zeehomb-Meter': '1' },
+      signal: AbortSignal.timeout(path === 'spd/r' ? 30000 : body ? 12000 : 3500),
+    });
+    if (!response.ok) throw new Error('仪表请求失败');
+    return response.text();
+  }
+
+  async function speed(op, expected) {
+    const reply = await exchange(`spd/${op}`);
+    const match = /^AE5I (WS\.2\.0[1234]) ([01])\n$/.exec(reply);
+    if (!match || reply.length !== 15 || (version && version !== match[1])) throw new Error('表显回执无效');
+    version = match[1];
+    const actual = reply[13] === '1';
+    if (expected !== undefined && actual !== expected) throw new Error('仪表未确认表显设置');
+    return actual;
+  }
+
+  async function card(op, field, expected) {
+    const reply = await exchange(`card/${op}`);
+    const match = /^AE5I (WS\.2\.0[1234]) CARD (\d{3}) ([12])\n$/.exec(reply);
+    if (!match || reply.length !== 24 || match[1] !== version || Number(match[2]) > 100) throw new Error('速度卡回执无效');
+    const result = { opacity: Number(match[2]), count: Number(match[3]) };
+    if (field && result[field] !== expected) throw new Error('仪表未确认速度卡设置');
+    return result;
+  }
+
+  async function update(run, saving = false) {
+    if (busy || (saving && !state)) return;
+    if (!saving) { version = null; audioFirmware = ''; keySettings = null; }
+    busy = true;
+    paint();
+    status.textContent = saving ? '正在保存…' : '正在读取…';
+    try {
+      state = await run();
+      opacity.value = String(state.opacity);
+      status.textContent = `AE5i ${version} · ${state.actual ? '实际轮速' : '原厂表显'} · ${state.count} 张卡 · ${state.opacity}%`;
+    } catch {
+      state = null;
+      keySettings = null;
+      audioFirmware = '';
+      status.textContent = '未读到有效回执。请检查连接的是自己的 AE5i 仪表 Wi‑Fi，确认装机版本，并允许 Chrome 访问本地网络，再重新读取。';
+    } finally {
+      busy = false;
+      paint();
+    }
+  }
+
+  async function detectAudio() {
+    const reply = await exchange('audio/read');
+    const match = /^([A-Za-z0-9][A-Za-z0-9_+-]{0,31} [A-Za-z0-9][A-Za-z0-9._+-]{0,31}) AUDIO READY\n$/.exec(reply);
+    return match?.[0] === reply ? match[1] : '';
+  }
+
+  read.onclick = audioOnly ? async () => {
+    if (busy) return;
+    busy = true;
+    audioFirmware = '';
+    paint();
+    status.textContent = '正在检测仪表音效…';
+    try {
+      audioFirmware = await detectAudio();
+    } catch {
+      // 网络或权限失败时保留重试入口。
+    } finally {
+      status.textContent = audioFirmware ? `${audioFirmware} · 可下发音效`
+        : '未检测到离线音效接口。请确认已连接自己的仪表 Wi‑Fi、允许 Chrome 访问本地网络，且仪表固件支持离线音效。';
+      busy = false;
+      paint();
+    }
+  } : () => update(async () => {
+    const actual = await speed('r');
+    const settings = await card('read');
+    if (['WS.2.02', 'WS.2.03', 'WS.2.04'].includes(version)) {
+      audioFirmware = await detectAudio().then(detected => detected === `AE5I ${version}` ? detected : '', () => '');
+    }
+    if (version === 'WS.2.03' || version === 'WS.2.04') {
+      keySettings = await exchange('key/read').then(parseKey, () => null);
+      if (keySettings) {
+        keyEnabled.checked = keySettings[0] === '1';
+        keyActions.forEach((select, i) => { select.value = keySettings[i + 1]; });
+        keyGap.value = String(Number(keySettings.slice(4, 8)));
+        keyHold.value = String(Number(keySettings.slice(8)));
+      }
+    }
+    return { actual, ...settings };
+  });
+  function validKey(encoded) {
+    return encoded.length === 12 && /^[01][0-4]{3}[0-9]{8}$/.test(encoded) && (version === 'WS.2.04' || !encoded.slice(1, 4).includes('4'))
+      && Number(encoded.slice(4, 8)) >= 150 && Number(encoded.slice(4, 8)) <= 700
+      && Number(encoded.slice(8)) >= 400 && Number(encoded.slice(8)) <= 4000;
+  }
+  function parseKey(reply) {
+    const match = /^AE5I (WS\.2\.0[34]) KEY ([0-9]{12})\n$/.exec(reply);
+    return match && reply.length === 30 && match[1] === version && validKey(match[2]) ? match[2] : null;
+  }
+  keySave.onclick = async () => {
+    if (busy || !keySettings) return;
+    const encoded = [keyEnabled.checked ? '1' : '0', ...keyActions.map(select => select.value),
+      keyGap.value.padStart(4, '0'), keyHold.value.padStart(4, '0')].join('');
+    if (!validKey(encoded)) {
+      status.textContent = '双击窗口应为 150–700 毫秒，长按阈值应为 400–4000 毫秒。';
+      return;
+    }
+    busy = true;
+    paint();
+    try {
+      if (parseKey(await exchange(`key/${encoded}`)) !== encoded) throw new Error();
+      keySettings = encoded;
+      status.textContent = '仪表已保存自定义键设置。';
+    } catch {
+      keySettings = null;
+      status.textContent = '未收到仪表确认。请重新读取设置。';
+    } finally {
+      busy = false;
+      paint();
+    }
+  };
+  send.onclick = async () => {
+    if (busy || !audioFirmware) return;
+    const selected = file.files?.[0], target = slot.value;
+    if (!/^[1-5]$/.test(target)) {
+      status.textContent = '请选择要替换的音效槽位。';
+      return;
+    }
+    if (!selected || !/\.mp3$/i.test(selected.name) || selected.size < 4 || selected.size > 200000) {
+      status.textContent = '请选择不超过 200KB 的 MP3 文件。';
+      return;
+    }
+    if (!confirm(`替换仪表音效槽位 000${target}？`)) return;
+    busy = true;
+    paint();
+    status.textContent = '正在下发到仪表…';
+    let sent = false;
+    try {
+      if (await detectAudio() !== audioFirmware) throw new Error();
+      sent = true;
+      const reply = await exchange(`audio/${target}`, selected.slice(0, selected.size, ''));
+      if (reply === `${audioFirmware} AUDIO QUEUED ${target}\n`) {
+        status.textContent = `仪表已接收槽位 000${target} 的音效，请在车上确认播放结果。`;
+      } else if (reply === `${audioFirmware} AUDIO REJECTED\n`) {
+        status.textContent = '仪表未将音效加入处理队列。';
+      } else throw new Error();
+    } catch {
+      audioFirmware = '';
+      status.textContent = sent ? '未收到仪表回执。请先到车上确认槽位，再决定是否重试。'
+        : '写入前未能确认仪表音效接口，请重新检测。';
+    } finally {
+      busy = false;
+      paint();
+    }
+  };
+  speedButton.onclick = () => update(async () => ({ ...state, actual: await speed(state.actual ? '0' : '1', !state.actual) }), true);
+  countButton.onclick = () => update(async () => {
+    const count = state.count === 1 ? 2 : 1;
+    return { ...state, ...await card(`C00${count}`, 'count', count) };
+  }, true);
+  opacity.oninput = paint;
+  apply.onclick = () => update(async () => {
+    const selected = Number(opacity.value);
+    if (!Number.isInteger(selected) || selected < 0 || selected > 100) return state;
+    return { ...state, ...await card(`O${String(selected).padStart(3, '0')}`, 'opacity', selected) };
+  }, true);
+  paint();
+})();
+</script>
+</body>
+</html>
