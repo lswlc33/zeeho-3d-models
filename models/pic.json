@@ -1,6 +1,6 @@
 {
-  "ver": 9,
-  "updated": "2026-12-01",
+  "ver": 10,
+  "updated": "2026-12-06",
   "note": "静态车辆立绘清单；file 相对 models/pic/ 目录。官方车模在前（按 AE 数字升序），第三方在后",
   "items": [
     {
@@ -218,6 +218,15 @@
       "ver": 1,
       "origin": "https://oss-cfmoto.zeehoev.com/uploads/zeeho-client-pc/media/1758785766710.png",
       "note": "AE8 银白+荧光绿拉花"
+    },
+    {
+      "id": "ez3i-tdr0303z",
+      "name": "EZ3i TDR0303Z",
+      "file": "EZ3i-TDR0303Z.png",
+      "size": 262231,
+      "ver": 1,
+      "origin": "https://oss-cfmoto.zeehoev.com/uploads/zeeho-client-pc/media/1759202022652.png",
+      "note": "EZ3i"
     }
   ]
 }
