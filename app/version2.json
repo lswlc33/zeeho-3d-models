@@ -54,6 +54,33 @@
           "NSPhotoLibraryUsageDescription": "仅在你选择图片上传时使用照片选择器，不会后台读取或上传已有照片。"
         }
       }
+    },
+    {
+      "name": "几何面板",
+      "type": "1",
+      "bundleIdentifier": "io.github.lswlc33.zeehocoui.ios",
+      "developerName": "lswlc33",
+      "subtitle": "极核电动车车况与骑行数据面板",
+      "localizedDescription": "几何面板是独立的极核电动车数据面板，提供车况、电量、骑行记录和已适配车辆设置。",
+      "category": "public.app-category.utilities",
+      "iconURL": "https://zhb.xn--fiqz59cpva341l.top/app/icon-ios-1024.png",
+      "version": "0.22.0",
+      "buildVersion": "65",
+      "versionDate": "2026-12-13T17:40:35Z",
+      "versionDescription": "新增车机互联投屏页与 CarPlay 启停。\n新增今日任务快捷指令与灵动岛三态。\n优化我的页面任务入口与独立刷新保存。\n优化轨迹回放地图渲染与缩放。\n修复积分商城商品图片无法显示。",
+      "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa?sha256=b0c90e357e811b621727e5a5078add9041ad05c5fa2c701dd04e611b7a8c77f4",
+      "size": 21368167,
+      "versions": [
+        {
+          "version": "0.22.0",
+          "buildVersion": "65",
+          "date": "2026-12-13T17:40:35Z",
+          "localizedDescription": "新增车机互联投屏页与 CarPlay 启停。\n新增今日任务快捷指令与灵动岛三态。\n优化我的页面任务入口与独立刷新保存。\n优化轨迹回放地图渲染与缩放。\n修复积分商城商品图片无法显示。",
+          "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa?sha256=b0c90e357e811b621727e5a5078add9041ad05c5fa2c701dd04e611b7a8c77f4",
+          "size": 21368167,
+          "minOSVersion": "15.0"
+        }
+      ]
     }
   ],
   "news": []
