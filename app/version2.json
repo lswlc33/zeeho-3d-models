@@ -64,13 +64,22 @@
       "localizedDescription": "几何面板是独立的极核电动车数据面板，提供车况、电量、骑行记录和已适配车辆设置。",
       "category": "public.app-category.utilities",
       "iconURL": "https://zhb.xn--fiqz59cpva341l.top/app/icon-ios-1024.png",
-      "version": "0.24.1",
-      "buildVersion": "71",
-      "versionDate": "2026-12-21T08:26:21Z",
-      "versionDescription": "优化 CarPlay 预览加载和恢复。\n调整实时活动信息展示。\n优化停车地图定位与缩放。\n修复下拉刷新卡住的问题。\n完善应用日志和缓存展示。\n支持导出 OTA、投屏和 CarPlay 日志。",
-      "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa?sha256=c84075b1d97593a7c2da48cd00f7c62d0aa440c152c6de260bda6bc99ec42c35",
-      "size": 21615194,
+      "version": "0.24.4",
+      "buildVersion": "74",
+      "versionDate": "2026-12-22T03:56:17Z",
+      "versionDescription": "优化固件更新与刷写布局，移除当前仪表版本显示。\n调整固件传输为横向进度条，修复百分比重复显示。\n优化感应解锁与 NFC 钥匙管理界面。\n支持新增壁纸时留空名称自动命名。\n优化壁纸商城预览操作栏与小组件设置。\n优化自动任务设置修改后即时保存。\n调整仪表功率上限并修复回收显示。\n优化音乐封面背景与设置响应。",
+      "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa?sha256=50456855ed8b0167a2ed6f2ef45f5eea19e47ec69f236298010494800701e857",
+      "size": 21793285,
       "versions": [
+        {
+          "version": "0.24.4",
+          "buildVersion": "74",
+          "date": "2026-12-22T03:56:17Z",
+          "localizedDescription": "优化固件更新与刷写布局，移除当前仪表版本显示。\n调整固件传输为横向进度条，修复百分比重复显示。\n优化感应解锁与 NFC 钥匙管理界面。\n支持新增壁纸时留空名称自动命名。\n优化壁纸商城预览操作栏与小组件设置。\n优化自动任务设置修改后即时保存。\n调整仪表功率上限并修复回收显示。\n优化音乐封面背景与设置响应。",
+          "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa?sha256=50456855ed8b0167a2ed6f2ef45f5eea19e47ec69f236298010494800701e857",
+          "size": 21793285,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.24.1",
           "buildVersion": "71",
