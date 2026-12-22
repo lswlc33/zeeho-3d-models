@@ -64,13 +64,22 @@
       "localizedDescription": "几何面板是独立的极核电动车数据面板，提供车况、电量、骑行记录和已适配车辆设置。",
       "category": "public.app-category.utilities",
       "iconURL": "https://zhb.xn--fiqz59cpva341l.top/app/icon-ios-1024.png",
-      "version": "0.24.4",
-      "buildVersion": "74",
-      "versionDate": "2026-12-22T03:56:17Z",
-      "versionDescription": "优化固件更新与刷写布局，移除当前仪表版本显示。\n调整固件传输为横向进度条，修复百分比重复显示。\n优化感应解锁与 NFC 钥匙管理界面。\n支持新增壁纸时留空名称自动命名。\n优化壁纸商城预览操作栏与小组件设置。\n优化自动任务设置修改后即时保存。\n调整仪表功率上限并修复回收显示。\n优化音乐封面背景与设置响应。",
-      "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa?sha256=50456855ed8b0167a2ed6f2ef45f5eea19e47ec69f236298010494800701e857",
-      "size": 21793285,
+      "version": "0.24.5",
+      "buildVersion": "75",
+      "versionDate": "2026-12-22T04:34:37Z",
+      "versionDescription": "调整检查更新和本地固件刷写至底部悬浮栏。\n支持编辑订阅地址和名称，保留排序与启用状态。\n优化订阅地址校验和更换地址后的清单加载。",
+      "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa?sha256=4e70ae0d8d11e25b133c0962767abfc2ded453cedaefda20a2370b5501107e8e",
+      "size": 21796843,
       "versions": [
+        {
+          "version": "0.24.5",
+          "buildVersion": "75",
+          "date": "2026-12-22T04:34:37Z",
+          "localizedDescription": "调整检查更新和本地固件刷写至底部悬浮栏。\n支持编辑订阅地址和名称，保留排序与启用状态。\n优化订阅地址校验和更换地址后的清单加载。",
+          "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa?sha256=4e70ae0d8d11e25b133c0962767abfc2ded453cedaefda20a2370b5501107e8e",
+          "size": 21796843,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.24.4",
           "buildVersion": "74",
