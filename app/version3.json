@@ -1,1 +1,1 @@
-{"versionCode":79,"versionName":"0.25.2","url":"https://lswlc33.github.io/zeeho-3d-models/app/zhbnext.apk","notes":"修复应用图标显示一致性。","packageName":"io.github.lswlc33.zeehocoui","sha256":"43b081466d6cf31bfad4c16006ea32b942445f4d3ce504729a2be272a2892a64","size":5641942}
+{"versionCode":80,"versionName":"0.25.3","url":"https://lswlc33.github.io/zeeho-3d-models/app/zhbnext.apk","notes":"支持爱车首页卡片编辑。\n优化固件首次进入自动检查。\n修复检查更新缓存未刷新。\n修复已下载固件重复下载。","packageName":"io.github.lswlc33.zeehocoui","sha256":"a7370243bd6dc422bbdca4c32389d787062ed4af3251b825f7b45a06a386df39","size":5671848}
