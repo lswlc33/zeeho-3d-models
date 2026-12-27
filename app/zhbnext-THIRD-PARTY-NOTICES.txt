@@ -1,7 +1,7 @@
 几何面板 / Third-party notices
 
 范围：:webnext:releaseRuntimeClasspath 的全部 resolved runtime artifacts（含传递依赖）。
-导出 112 行；去重后 112 个 artifact。
+导出 121 行；去重后 121 个 artifact。
 本清单不包含构建工具、Android 系统本身，也不宣称每个类都通过 R8 保留。
 POM 仅作为声明证据；下方同时保留上游许可证、NOTICE、版权信息及归档内已有文本。
 本项目 native-shared 为第一方模块；此处不授予该模块开源许可。
@@ -341,6 +341,16 @@ androidx.customview:customview-poolingcontainer:1.0.0
     原声明：[{"comments": "", "distribution": "repo", "name": "The Apache Software License, Version 2.0", "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"}]
   文本：texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt；来源 https://raw.githubusercontent.com/androidx/androidx/androidx-main/LICENSE.txt
 
+androidx.customview:customview:1.0.0
+  属性：third-party
+  Artifact：customview-1.0.0.aar；SHA-256 20e5b8f6526a34595a604f56718da81167c0b40a7a94a57daa355663f2594df2
+  复核许可表达式：Apache-2.0
+  上游：https://cs.android.com/androidx/platform/frameworks/support
+  范围说明：官方 Google Maven POM 与 AndroidX 上游 LICENSE；归档中的原有文本另外原样保留。
+  POM：https://dl.google.com/dl/android/maven2/androidx/customview/customview/1.0.0/customview-1.0.0.pom；SHA-256 ce9e47b87184f5bd5e139e9becd5b26476d42d78c31bf2fdedc37acb41b9ad49
+    原声明：[{"comments": "", "distribution": "repo", "name": "The Apache Software License, Version 2.0", "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"}]
+  文本：texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt；来源 https://raw.githubusercontent.com/androidx/androidx/androidx-main/LICENSE.txt
+
 androidx.documentfile:documentfile:1.0.0
   属性：third-party
   Artifact：documentfile-1.0.0.aar；SHA-256 865a061ef2fad16522f8433536b8d47208c46ff7c7745197dfa1eeb481869487
@@ -368,6 +378,16 @@ androidx.emoji2:emoji2:1.4.0
   上游：https://cs.android.com/androidx/platform/frameworks/support
   范围说明：官方 Google Maven POM 与 AndroidX 上游 LICENSE；归档中的原有文本另外原样保留。
   POM：https://dl.google.com/dl/android/maven2/androidx/emoji2/emoji2/1.4.0/emoji2-1.4.0.pom；SHA-256 1f67221484f7d1260eb6e2b490cd4e7046bf5cb536276d79f972ad3f198b474d
+    原声明：[{"comments": "", "distribution": "repo", "name": "The Apache Software License, Version 2.0", "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"}]
+  文本：texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt；来源 https://raw.githubusercontent.com/androidx/androidx/androidx-main/LICENSE.txt
+
+androidx.fragment:fragment:1.8.9
+  属性：third-party
+  Artifact：fragment-1.8.9.aar；SHA-256 12de5b89ab6641c1d8da82b63dc816652622b06d2781b949b6fbd2dff9fac492
+  复核许可表达式：Apache-2.0
+  上游：https://cs.android.com/androidx/platform/frameworks/support
+  范围说明：官方 Google Maven POM 与 AndroidX 上游 LICENSE；归档中的原有文本另外原样保留。
+  POM：https://dl.google.com/dl/android/maven2/androidx/fragment/fragment/1.8.9/fragment-1.8.9.pom；SHA-256 8135a58b3ec9379c8afb4acce863f35e7654fddf1c602191f8d3feec13afed36
     原声明：[{"comments": "", "distribution": "repo", "name": "The Apache Software License, Version 2.0", "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"}]
   文本：texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt；来源 https://raw.githubusercontent.com/androidx/androidx/androidx-main/LICENSE.txt
 
@@ -704,6 +724,16 @@ androidx.versionedparcelable:versionedparcelable:1.1.1
     原声明：[{"comments": "", "distribution": "repo", "name": "The Apache Software License, Version 2.0", "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"}]
   文本：texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt；来源 https://raw.githubusercontent.com/androidx/androidx/androidx-main/LICENSE.txt
 
+androidx.viewpager:viewpager:1.0.0
+  属性：third-party
+  Artifact：viewpager-1.0.0.aar；SHA-256 147af4e14a1984010d8f155e5e19d781f03c1d70dfed02a8e0d18428b8fc8682
+  复核许可表达式：Apache-2.0
+  上游：https://cs.android.com/androidx/platform/frameworks/support
+  范围说明：官方 Google Maven POM 与 AndroidX 上游 LICENSE；归档中的原有文本另外原样保留。
+  POM：https://dl.google.com/dl/android/maven2/androidx/viewpager/viewpager/1.0.0/viewpager-1.0.0.pom；SHA-256 1f72f836339d03c6eb013f65075e76ca87075a577578eb4f95f74a3a5d253128
+    原声明：[{"comments": "", "distribution": "repo", "name": "The Apache Software License, Version 2.0", "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"}]
+  文本：texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt；来源 https://raw.githubusercontent.com/androidx/androidx/androidx-main/LICENSE.txt
+
 androidx.window:window-core-android:1.5.0
   属性：third-party
   Artifact：window-core.aar；SHA-256 d0d50db0756194a6d49a66ad8dafd17b24b4c5fbd8379375056e2eb9bdfeaf22
@@ -726,6 +756,16 @@ androidx.window:window:1.5.0
   文本：texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt；来源 https://raw.githubusercontent.com/androidx/androidx/androidx-main/LICENSE.txt
   文本：texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt；来源 artifact!/META-INF/androidx/window/window/LICENSE.txt
 
+com.google.code.gson:gson:2.10.1
+  属性：third-party
+  Artifact：gson-2.10.1.jar；SHA-256 4241c14a7727c34feea6507ec801318a3d4a90f070e4525681079fb94ee4c593
+  复核许可表达式：Apache-2.0
+  上游：https://github.com/google/gson
+  范围说明：按 2.10.1 上游 LICENSE 留存。
+  POM：https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.pom；SHA-256 d2b115634f5c085db4b9c9ffc2658e89e231fdbfbe2242121a1cd95d4d948dd7
+    原声明：[{"comments": "", "distribution": "", "name": "Apache-2.0", "url": "https://www.apache.org/licenses/LICENSE-2.0.txt"}]
+  文本：texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt；来源 https://raw.githubusercontent.com/google/gson/gson-parent-2.10.1/LICENSE
+
 com.google.guava:listenablefuture:1.0
   属性：third-party
   Artifact：listenablefuture-1.0.jar；SHA-256 e4ad7607e5c0477c6f890ef26a49cb8d1bb4dffb650bab4502afee64644e3069
@@ -737,6 +777,16 @@ com.google.guava:listenablefuture:1.0
   POM：https://repo.maven.apache.org/maven2/com/google/guava/guava-parent/26.0-android/guava-parent-26.0-android.pom；SHA-256 f8698ab46ca996ce889c1afc8ca4f25eb8ac6b034dc898d4583742360016cc04
     原声明：[{"comments": "", "distribution": "repo", "name": "The Apache Software License, Version 2.0", "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"}]
   文本：texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt；来源 https://raw.githubusercontent.com/google/guava/v26.0/COPYING
+
+com.jakewharton.timber:timber:5.0.1
+  属性：third-party
+  Artifact：timber-5.0.1.aar；SHA-256 c6edddfcc8eff42a1604c8577fcfa4b4ffd9f252122c52ea36cfe7967f512f71
+  复核许可表达式：Apache-2.0
+  上游：https://github.com/JakeWharton/timber
+  范围说明：按 5.0.1 上游 LICENSE.txt 留存。
+  POM：https://repo.maven.apache.org/maven2/com/jakewharton/timber/timber/5.0.1/timber-5.0.1.pom；SHA-256 47caeb2d78b331edf9eebff21de4599cec469ec75f9c9cf118e42455412ce917
+    原声明：[{"comments": "", "distribution": "repo", "name": "The Apache Software License, Version 2.0", "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"}]
+  文本：texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt；来源 https://raw.githubusercontent.com/JakeWharton/timber/5.0.1/LICENSE.txt
 
 com.materialkolor:material-color-utilities-android:6.1.0
   属性：third-party
@@ -992,8 +1042,8 @@ org.bouncycastle:bcprov-jdk18on:1.87
   属性：third-party
   Artifact：bcprov-jdk18on-1.87.jar；SHA-256 12d2d3dd82a9ec15e92ec7c7943ee64f6097c6dc12c07e984f1693b77565b9aa
   复核许可表达式：MIT
-  上游：https://www.bouncycastle.org/
-  范围说明：Bouncy Castle Licence，保留归档内的原始许可证。
+  上游：https://www.bouncycastle.org/download/bouncy-castle-java/
+  范围说明：完整 MIT 许可与 Bouncy Castle 版权信息直接取自实际 bcprov JAR 的 META-INF/LICENSE.md；保留 POM 及继承链。
   POM：https://repo.maven.apache.org/maven2/org/bouncycastle/bcprov-jdk18on/1.87/bcprov-jdk18on-1.87.pom；SHA-256 5f47acac9808ce09227323c51fb0d2301b1a985bfb8fb8eefdfd3c0dd9825a0c
     原声明：[{"comments": "", "distribution": "repo", "name": "Bouncy Castle Licence", "url": "https://www.bouncycastle.org/licence.html"}]
   文本：texts/0e01f1549c9022f406392ac2947d32223b7c2e977d21ea2f8c182fdeb4dae5fd.txt；来源 artifact!/META-INF/LICENSE.md
@@ -1204,6 +1254,46 @@ org.jspecify:jspecify:1.0.0
     原声明：[{"comments": "", "distribution": "", "name": "The Apache License, Version 2.0", "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"}]
   文本：texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt；来源 https://raw.githubusercontent.com/jspecify/jspecify/v1.0.0/LICENSE
 
+org.maplibre.gl:android-sdk-geojson:6.0.1
+  属性：third-party
+  Artifact：android-sdk-geojson-6.0.1.jar；SHA-256 0c4e4258ce258da9740c17c76f3ae90f89fcfa5822a797f5d466b35410571363
+  复核许可表达式：MIT
+  上游：https://github.com/maplibre/maplibre-java
+  范围说明：POM 声明 Apache-2.0，但 6.0.1 上游 LICENSE 为 MIT；以实际 LICENSE 留存并保留 POM 继承链。
+  POM：https://repo.maven.apache.org/maven2/org/maplibre/gl/android-sdk-geojson/6.0.1/android-sdk-geojson-6.0.1.pom；SHA-256 c4c5d3ca85dc344e0fbdf2c40a22eb2e55bdc5892b44e94377e54fa7bd0c28e2
+    原声明：[{"comments": "", "distribution": "", "name": "The Apache Software License, Version 2.0", "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"}]
+  文本：texts/16a8402927b346cd8718517374aacf5ab9ac7e9ef02ffe8c41f2bef697e013a3.txt；来源 https://raw.githubusercontent.com/maplibre/maplibre-java/6.0.1/LICENSE
+
+org.maplibre.gl:android-sdk-turf:6.0.1
+  属性：third-party
+  Artifact：android-sdk-turf-6.0.1.jar；SHA-256 c0fd543d17fbd3b7c2e946515caf2d53b602f0eac1438ad4dca731d9a508af79
+  复核许可表达式：MIT
+  上游：https://github.com/maplibre/maplibre-java
+  范围说明：POM 声明 Apache-2.0，但 6.0.1 上游 LICENSE 为 MIT；以实际 LICENSE 留存并保留 POM 继承链。
+  POM：https://repo.maven.apache.org/maven2/org/maplibre/gl/android-sdk-turf/6.0.1/android-sdk-turf-6.0.1.pom；SHA-256 d1412707b1caac09be5bc25338189b9d89250806f7eb6be90655c0ff54b3f6f9
+    原声明：[{"comments": "", "distribution": "", "name": "The Apache Software License, Version 2.0", "url": "http://www.apache.org/licenses/LICENSE-2.0.txt"}]
+  文本：texts/16a8402927b346cd8718517374aacf5ab9ac7e9ef02ffe8c41f2bef697e013a3.txt；来源 https://raw.githubusercontent.com/maplibre/maplibre-java/6.0.1/LICENSE
+
+org.maplibre.gl:android-sdk:13.8.0
+  属性：third-party
+  Artifact：android-sdk-13.8.0.aar；SHA-256 d6705cb8759117e0ba49cdf1ccbfcbb8810b2f55fa110e11ceb57f742b27beb4
+  复核许可表达式：BSD-2-Clause
+  上游：https://github.com/maplibre/maplibre-native
+  范围说明：按 13.8.0 上游 LICENSE.md 留存；POM 声明 BSD 并指向 BSD-2-Clause。
+  POM：https://repo.maven.apache.org/maven2/org/maplibre/gl/android-sdk/13.8.0/android-sdk-13.8.0.pom；SHA-256 5a888d56b00c3e93a7298f7493c4e4c4378ea7e607fb4cc33033ad5843731d16
+    原声明：[{"comments": "", "distribution": "", "name": "BSD", "url": "https://opensource.org/licenses/BSD-2-Clause"}]
+  文本：texts/554cff8b6f6d2e77629e8c6eab769844ab86adc610ca2d60401ba2e0dce3c229.txt；来源 https://raw.githubusercontent.com/maplibre/maplibre-native/android-v13.8.0/LICENSE.md
+
+org.maplibre.gl:maplibre-android-gestures:0.0.4
+  属性：third-party
+  Artifact：maplibre-android-gestures-0.0.4.aar；SHA-256 44ff4fc2dd8bfbcf54a06f219e7ab40a2062eb6b4a10dcbf1f4e02b4a30c61af
+  复核许可表达式：BSD-2-Clause
+  上游：https://github.com/maplibre/maplibre-gestures-android
+  范围说明：按 0.0.4 上游 LICENSE.md 留存；POM 声明 BSD 并指向 BSD-2-Clause。
+  POM：https://repo.maven.apache.org/maven2/org/maplibre/gl/maplibre-android-gestures/0.0.4/maplibre-android-gestures-0.0.4.pom；SHA-256 4f7f178c649295c89a4b5fa3927bc714ffb9e29866d66ca635c5f0415ea83f2e
+    原声明：[{"comments": "", "distribution": "", "name": "BSD", "url": "https://opensource.org/licenses/BSD-2-Clause"}]
+  文本：texts/e82169bcba4d61ddb2d838aa154d153517e227efb07a60668efbcc472b18773f.txt；来源 https://raw.githubusercontent.com/maplibre/maplibre-gestures-android/0.0.4/LICENSE.md
+
 org.slf4j:slf4j-api:2.0.19
   属性：third-party
   Artifact：slf4j-api-2.0.19.jar；SHA-256 e91ff6d720609e7a194ffe758c3ed5c84e798617ae07b0a0f6a4fe229741b4bb
@@ -1238,6 +1328,34 @@ NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPO
 NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
 DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT
 OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.**
+
+
+==============================================================================
+完整保留文本：texts/16a8402927b346cd8718517374aacf5ab9ac7e9ef02ffe8c41f2bef697e013a3.txt
+适用组件：org.maplibre.gl:android-sdk-geojson:6.0.1, org.maplibre.gl:android-sdk-turf:6.0.1
+证据来源：https://raw.githubusercontent.com/maplibre/maplibre-java/6.0.1/LICENSE
+------------------------------------------------------------------------------
+The MIT License (MIT)
+
+Copyright (c) 2018 Mapbox
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 
 
 ==============================================================================
@@ -1293,6 +1411,43 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+
+==============================================================================
+完整保留文本：texts/554cff8b6f6d2e77629e8c6eab769844ab86adc610ca2d60401ba2e0dce3c229.txt
+适用组件：org.maplibre.gl:android-sdk:13.8.0
+证据来源：https://raw.githubusercontent.com/maplibre/maplibre-native/android-v13.8.0/LICENSE.md
+------------------------------------------------------------------------------
+BSD 2-Clause License
+
+Copyright (c) 2021 MapLibre contributors
+
+Copyright (c) 2018-2021 MapTiler.com
+
+Copyright (c) 2014-2020 Mapbox
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+* Redistributions of source code must retain the above copyright
+  notice, this list of conditions and the following disclaimer.
+* Redistributions in binary form must reproduce the above copyright
+  notice, this list of conditions and the following disclaimer in
+  the documentation and/or other materials provided with the
+  distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO,
+THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 
 ==============================================================================
@@ -1708,7 +1863,7 @@ Exhibit B - "Incompatible With Secondary Licenses" Notice
 
 ==============================================================================
 完整保留文本：texts/809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0.txt
-适用组件：androidx.activity:activity-compose:1.13.0, androidx.activity:activity-ktx:1.13.0, androidx.activity:activity:1.13.0, androidx.annotation:annotation-experimental:1.4.1, androidx.annotation:annotation-jvm:1.10.0, androidx.arch.core:core-common:2.2.0, androidx.arch.core:core-runtime:2.2.0, androidx.autofill:autofill:1.0.0, androidx.collection:collection-jvm:1.5.0, androidx.collection:collection-ktx:1.5.0, androidx.compose.animation:animation-android:1.11.2, androidx.compose.animation:animation-core-android:1.11.2, androidx.compose.foundation:foundation-android:1.11.2, androidx.compose.foundation:foundation-layout-android:1.11.2, androidx.compose.material3:material3-window-size-class-android:1.4.0, androidx.compose.runtime:runtime-android:1.11.2, androidx.compose.runtime:runtime-annotation-android:1.11.2, androidx.compose.runtime:runtime-retain-android:1.11.2, androidx.compose.runtime:runtime-saveable-android:1.11.2, androidx.compose.ui:ui-android:1.11.2, androidx.compose.ui:ui-geometry-android:1.11.2, androidx.compose.ui:ui-graphics-android:1.11.2, androidx.compose.ui:ui-text-android:1.11.2, androidx.compose.ui:ui-unit-android:1.11.2, androidx.compose.ui:ui-util-android:1.11.2, androidx.concurrent:concurrent-futures:1.1.0, androidx.core:core-ktx:1.18.0, androidx.core:core-viewtree:1.0.0, androidx.core:core:1.18.0, androidx.customview:customview-poolingcontainer:1.0.0, androidx.documentfile:documentfile:1.0.0, androidx.dynamicanimation:dynamicanimation:1.0.0, androidx.emoji2:emoji2:1.4.0, androidx.graphics:graphics-path:1.0.1, androidx.interpolator:interpolator:1.0.0, androidx.legacy:legacy-support-core-utils:1.0.0, androidx.lifecycle:lifecycle-common-jvm:2.11.0, androidx.lifecycle:lifecycle-livedata-core-ktx:2.11.0, androidx.lifecycle:lifecycle-livedata-core:2.11.0, androidx.lifecycle:lifecycle-livedata:2.11.0, androidx.lifecycle:lifecycle-process:2.11.0, androidx.lifecycle:lifecycle-runtime-android:2.11.0, androidx.lifecycle:lifecycle-runtime-compose-android:2.11.0, androidx.lifecycle:lifecycle-runtime-ktx-android:2.11.0, androidx.lifecycle:lifecycle-viewmodel-android:2.11.0, androidx.lifecycle:lifecycle-viewmodel-compose-android:2.11.0, androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.0, androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.0, androidx.lifecycle:lifecycle-viewmodel:2.11.0, androidx.loader:loader:1.0.0, androidx.localbroadcastmanager:localbroadcastmanager:1.0.0, androidx.navigation3:navigation3-runtime-android:1.1.4, androidx.navigation3:navigation3-ui-android:1.1.4, androidx.navigationevent:navigationevent-android:1.1.2, androidx.navigationevent:navigationevent-compose-android:1.1.2, androidx.print:print:1.0.0, androidx.profileinstaller:profileinstaller:1.4.0, androidx.savedstate:savedstate-android:1.4.0, androidx.savedstate:savedstate-compose-android:1.4.0, androidx.savedstate:savedstate-ktx:1.4.0, androidx.startup:startup-runtime:1.2.0, androidx.tracing:tracing:1.2.0, androidx.transition:transition:1.6.0, androidx.versionedparcelable:versionedparcelable:1.1.1, androidx.window:window-core-android:1.5.0, androidx.window:window:1.5.0, org.jetbrains.androidx.lifecycle:lifecycle-common-jvm:2.11.0, org.jetbrains.androidx.lifecycle:lifecycle-runtime-android:2.11.0, org.jetbrains.androidx.lifecycle:lifecycle-runtime-compose-android:2.11.0, org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-android:2.11.0, org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose-android:2.11.0, org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.0
+适用组件：androidx.activity:activity-compose:1.13.0, androidx.activity:activity-ktx:1.13.0, androidx.activity:activity:1.13.0, androidx.annotation:annotation-experimental:1.4.1, androidx.annotation:annotation-jvm:1.10.0, androidx.arch.core:core-common:2.2.0, androidx.arch.core:core-runtime:2.2.0, androidx.autofill:autofill:1.0.0, androidx.collection:collection-jvm:1.5.0, androidx.collection:collection-ktx:1.5.0, androidx.compose.animation:animation-android:1.11.2, androidx.compose.animation:animation-core-android:1.11.2, androidx.compose.foundation:foundation-android:1.11.2, androidx.compose.foundation:foundation-layout-android:1.11.2, androidx.compose.material3:material3-window-size-class-android:1.4.0, androidx.compose.runtime:runtime-android:1.11.2, androidx.compose.runtime:runtime-annotation-android:1.11.2, androidx.compose.runtime:runtime-retain-android:1.11.2, androidx.compose.runtime:runtime-saveable-android:1.11.2, androidx.compose.ui:ui-android:1.11.2, androidx.compose.ui:ui-geometry-android:1.11.2, androidx.compose.ui:ui-graphics-android:1.11.2, androidx.compose.ui:ui-text-android:1.11.2, androidx.compose.ui:ui-unit-android:1.11.2, androidx.compose.ui:ui-util-android:1.11.2, androidx.concurrent:concurrent-futures:1.1.0, androidx.core:core-ktx:1.18.0, androidx.core:core-viewtree:1.0.0, androidx.core:core:1.18.0, androidx.customview:customview-poolingcontainer:1.0.0, androidx.customview:customview:1.0.0, androidx.documentfile:documentfile:1.0.0, androidx.dynamicanimation:dynamicanimation:1.0.0, androidx.emoji2:emoji2:1.4.0, androidx.fragment:fragment:1.8.9, androidx.graphics:graphics-path:1.0.1, androidx.interpolator:interpolator:1.0.0, androidx.legacy:legacy-support-core-utils:1.0.0, androidx.lifecycle:lifecycle-common-jvm:2.11.0, androidx.lifecycle:lifecycle-livedata-core-ktx:2.11.0, androidx.lifecycle:lifecycle-livedata-core:2.11.0, androidx.lifecycle:lifecycle-livedata:2.11.0, androidx.lifecycle:lifecycle-process:2.11.0, androidx.lifecycle:lifecycle-runtime-android:2.11.0, androidx.lifecycle:lifecycle-runtime-compose-android:2.11.0, androidx.lifecycle:lifecycle-runtime-ktx-android:2.11.0, androidx.lifecycle:lifecycle-viewmodel-android:2.11.0, androidx.lifecycle:lifecycle-viewmodel-compose-android:2.11.0, androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.0, androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.0, androidx.lifecycle:lifecycle-viewmodel:2.11.0, androidx.loader:loader:1.0.0, androidx.localbroadcastmanager:localbroadcastmanager:1.0.0, androidx.navigation3:navigation3-runtime-android:1.1.4, androidx.navigation3:navigation3-ui-android:1.1.4, androidx.navigationevent:navigationevent-android:1.1.2, androidx.navigationevent:navigationevent-compose-android:1.1.2, androidx.print:print:1.0.0, androidx.profileinstaller:profileinstaller:1.4.0, androidx.savedstate:savedstate-android:1.4.0, androidx.savedstate:savedstate-compose-android:1.4.0, androidx.savedstate:savedstate-ktx:1.4.0, androidx.startup:startup-runtime:1.2.0, androidx.tracing:tracing:1.2.0, androidx.transition:transition:1.6.0, androidx.versionedparcelable:versionedparcelable:1.1.1, androidx.viewpager:viewpager:1.0.0, androidx.window:window-core-android:1.5.0, androidx.window:window:1.5.0, org.jetbrains.androidx.lifecycle:lifecycle-common-jvm:2.11.0, org.jetbrains.androidx.lifecycle:lifecycle-runtime-android:2.11.0, org.jetbrains.androidx.lifecycle:lifecycle-runtime-compose-android:2.11.0, org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-android:2.11.0, org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose-android:2.11.0, org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.0
 证据来源：artifact!/META-INF/androidx/activity/activity-compose/LICENSE.txt, artifact!/META-INF/androidx/activity/activity-ktx/LICENSE.txt, artifact!/META-INF/androidx/activity/activity/LICENSE.txt, artifact!/META-INF/androidx/annotation/annotation/LICENSE.txt, artifact!/META-INF/androidx/collection/collection-ktx/LICENSE.txt, artifact!/META-INF/androidx/collection/collection/LICENSE.txt, artifact!/META-INF/androidx/compose/animation/animation-core/LICENSE.txt, artifact!/META-INF/androidx/compose/animation/animation/LICENSE.txt, artifact!/META-INF/androidx/compose/foundation/foundation-layout/LICENSE.txt, artifact!/META-INF/androidx/compose/foundation/foundation/LICENSE.txt, artifact!/META-INF/androidx/compose/material3/material3-window-size-class/LICENSE.txt, artifact!/META-INF/androidx/compose/runtime/runtime-annotation/LICENSE.txt, artifact!/META-INF/androidx/compose/runtime/runtime-retain/LICENSE.txt, artifact!/META-INF/androidx/compose/runtime/runtime-saveable/LICENSE.txt, artifact!/META-INF/androidx/compose/runtime/runtime/LICENSE.txt, artifact!/META-INF/androidx/compose/ui/ui-geometry/LICENSE.txt, artifact!/META-INF/androidx/compose/ui/ui-graphics/LICENSE.txt, artifact!/META-INF/androidx/compose/ui/ui-text/LICENSE.txt, artifact!/META-INF/androidx/compose/ui/ui-unit/LICENSE.txt, artifact!/META-INF/androidx/compose/ui/ui-util/LICENSE.txt, artifact!/META-INF/androidx/compose/ui/ui/LICENSE.txt, artifact!/META-INF/androidx/core/core-ktx/LICENSE.txt, artifact!/META-INF/androidx/core/core-viewtree/LICENSE.txt, artifact!/META-INF/androidx/core/core/LICENSE.txt, artifact!/META-INF/androidx/lifecycle/lifecycle-common/LICENSE.txt, artifact!/META-INF/androidx/lifecycle/lifecycle-livedata-core-ktx/LICENSE.txt, artifact!/META-INF/androidx/lifecycle/lifecycle-livedata-core/LICENSE.txt, artifact!/META-INF/androidx/lifecycle/lifecycle-livedata/LICENSE.txt, artifact!/META-INF/androidx/lifecycle/lifecycle-process/LICENSE.txt, artifact!/META-INF/androidx/lifecycle/lifecycle-runtime-compose/LICENSE.txt, artifact!/META-INF/androidx/lifecycle/lifecycle-runtime-ktx/LICENSE.txt, artifact!/META-INF/androidx/lifecycle/lifecycle-runtime/LICENSE.txt, artifact!/META-INF/androidx/lifecycle/lifecycle-viewmodel-compose/LICENSE.txt, artifact!/META-INF/androidx/lifecycle/lifecycle-viewmodel-ktx/LICENSE.txt, artifact!/META-INF/androidx/lifecycle/lifecycle-viewmodel-savedstate/LICENSE.txt, artifact!/META-INF/androidx/lifecycle/lifecycle-viewmodel/LICENSE.txt, artifact!/META-INF/androidx/navigation3/navigation3-runtime/LICENSE.txt, artifact!/META-INF/androidx/navigation3/navigation3-ui/LICENSE.txt, artifact!/META-INF/androidx/navigationevent/navigationevent-compose/LICENSE.txt, artifact!/META-INF/androidx/navigationevent/navigationevent/LICENSE.txt, artifact!/META-INF/androidx/profileinstaller/profileinstaller/LICENSE.txt, artifact!/META-INF/androidx/savedstate/savedstate-compose/LICENSE.txt, artifact!/META-INF/androidx/savedstate/savedstate-ktx/LICENSE.txt, artifact!/META-INF/androidx/savedstate/savedstate/LICENSE.txt, artifact!/META-INF/androidx/startup/startup-runtime/LICENSE.txt, artifact!/META-INF/androidx/transition/transition/LICENSE.txt, artifact!/META-INF/androidx/window/window-core/LICENSE.txt, artifact!/META-INF/androidx/window/window/LICENSE.txt, artifact!/META-INF/org/jetbrains/androidx/lifecycle/lifecycle-common/LICENSE.txt, artifact!/META-INF/org/jetbrains/androidx/lifecycle/lifecycle-runtime-compose/LICENSE.txt, artifact!/META-INF/org/jetbrains/androidx/lifecycle/lifecycle-runtime/LICENSE.txt, artifact!/META-INF/org/jetbrains/androidx/lifecycle/lifecycle-viewmodel-compose/LICENSE.txt, artifact!/META-INF/org/jetbrains/androidx/lifecycle/lifecycle-viewmodel-savedstate/LICENSE.txt, artifact!/META-INF/org/jetbrains/androidx/lifecycle/lifecycle-viewmodel/LICENSE.txt, artifact!/lint.jar!/META-INF/androidx/compose/animation/animation-core-lint/LICENSE.txt, artifact!/lint.jar!/META-INF/androidx/compose/animation/animation-lint/LICENSE.txt, artifact!/lint.jar!/META-INF/androidx/compose/foundation/foundation-lint/LICENSE.txt, artifact!/lint.jar!/META-INF/androidx/compose/runtime/runtime-lint/LICENSE.txt, artifact!/lint.jar!/META-INF/androidx/compose/runtime/runtime-retain-lint/LICENSE.txt, artifact!/lint.jar!/META-INF/androidx/compose/runtime/runtime-saveable-lint/LICENSE.txt, artifact!/lint.jar!/META-INF/androidx/compose/ui/ui-graphics-lint/LICENSE.txt, artifact!/lint.jar!/META-INF/androidx/compose/ui/ui-lint/LICENSE.txt, artifact!/lint.jar!/META-INF/androidx/compose/ui/ui-text-lint/LICENSE.txt, https://raw.githubusercontent.com/androidx/androidx/androidx-main/LICENSE.txt
 ------------------------------------------------------------------------------
 
@@ -3432,8 +3587,8 @@ DEALINGS IN THE SOFTWARE.
 
 ==============================================================================
 完整保留文本：texts/cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30.txt
-适用组件：com.google.guava:listenablefuture:1.0, com.squareup.okhttp3:okhttp-android:5.5.1, com.squareup.okio:okio-jvm:3.18.2, io.github.suqi8.coui.kmp:coui-blur-android:2.3.0, io.github.suqi8.coui.kmp:coui-core-android:2.3.0, io.github.suqi8.coui.kmp:coui-icons-android:2.3.0, io.github.suqi8.coui.kmp:coui-nav-android:2.3.0, io.github.suqi8.coui.kmp:coui-preference-android:2.3.0, io.github.suqi8.coui.kmp:coui-shader-android:2.3.0, io.github.suqi8.coui.kmp:coui-squircle-android:2.3.0, io.github.suqi8.coui.kmp:coui-ui-android:2.3.0, org.jetbrains.kotlin:kotlin-stdlib:2.4.21, org.jetbrains.kotlinx:kotlinx-collections-immutable-jvm:0.5.1, org.jspecify:jspecify:1.0.0
-证据来源：https://raw.githubusercontent.com/JetBrains/kotlin/v2.4.20/license/LICENSE.txt, https://raw.githubusercontent.com/JetBrains/kotlin/v2.4.20/license/third_party/guava_license.txt, https://raw.githubusercontent.com/JetBrains/kotlin/v2.4.20/license/third_party/gwt_license.txt, https://raw.githubusercontent.com/Kotlin/kotlinx.collections.immutable/master/LICENSE.txt, https://raw.githubusercontent.com/google/guava/v26.0/COPYING, https://raw.githubusercontent.com/jspecify/jspecify/v1.0.0/LICENSE, https://raw.githubusercontent.com/lysine-dev/okhttp/parent-5.5.1/LICENSE.txt, https://raw.githubusercontent.com/lysine-dev/okio/parent-3.18.2/LICENSE.txt, https://raw.githubusercontent.com/suqi8/coui/550c1c51a18ca97eec7b706cdafb2a8fb6da4ff0/LICENSE
+适用组件：com.google.code.gson:gson:2.10.1, com.google.guava:listenablefuture:1.0, com.jakewharton.timber:timber:5.0.1, com.squareup.okhttp3:okhttp-android:5.5.1, com.squareup.okio:okio-jvm:3.18.2, io.github.suqi8.coui.kmp:coui-blur-android:2.3.0, io.github.suqi8.coui.kmp:coui-core-android:2.3.0, io.github.suqi8.coui.kmp:coui-icons-android:2.3.0, io.github.suqi8.coui.kmp:coui-nav-android:2.3.0, io.github.suqi8.coui.kmp:coui-preference-android:2.3.0, io.github.suqi8.coui.kmp:coui-shader-android:2.3.0, io.github.suqi8.coui.kmp:coui-squircle-android:2.3.0, io.github.suqi8.coui.kmp:coui-ui-android:2.3.0, org.jetbrains.kotlin:kotlin-stdlib:2.4.21, org.jetbrains.kotlinx:kotlinx-collections-immutable-jvm:0.5.1, org.jspecify:jspecify:1.0.0
+证据来源：https://raw.githubusercontent.com/JakeWharton/timber/5.0.1/LICENSE.txt, https://raw.githubusercontent.com/JetBrains/kotlin/v2.4.20/license/LICENSE.txt, https://raw.githubusercontent.com/JetBrains/kotlin/v2.4.20/license/third_party/guava_license.txt, https://raw.githubusercontent.com/JetBrains/kotlin/v2.4.20/license/third_party/gwt_license.txt, https://raw.githubusercontent.com/Kotlin/kotlinx.collections.immutable/master/LICENSE.txt, https://raw.githubusercontent.com/google/gson/gson-parent-2.10.1/LICENSE, https://raw.githubusercontent.com/google/guava/v26.0/COPYING, https://raw.githubusercontent.com/jspecify/jspecify/v1.0.0/LICENSE, https://raw.githubusercontent.com/lysine-dev/okhttp/parent-5.5.1/LICENSE.txt, https://raw.githubusercontent.com/lysine-dev/okio/parent-3.18.2/LICENSE.txt, https://raw.githubusercontent.com/suqi8/coui/550c1c51a18ca97eec7b706cdafb2a8fb6da4ff0/LICENSE
 ------------------------------------------------------------------------------
 
                                  Apache License
@@ -3871,6 +4026,71 @@ SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+
+
+==============================================================================
+完整保留文本：texts/e82169bcba4d61ddb2d838aa154d153517e227efb07a60668efbcc472b18773f.txt
+适用组件：org.maplibre.gl:maplibre-android-gestures:0.0.4
+证据来源：https://raw.githubusercontent.com/maplibre/maplibre-gestures-android/0.0.4/LICENSE.md
+------------------------------------------------------------------------------
+BSD 2-Clause License
+
+Copyright (c) 2018, Mapbox
+
+Copyright (c) 2024, MapLibre contributors
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+===========================================================================
+
+Mapbox Gestures for Android uses portions of Android Gesture Detectors Framework.
+
+Copyright (c) 2012, Almer Thie
+
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the following conditions are met:
+
+Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimer.
+Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other materials provided with the distribution.
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+===========================================================================
+
+Mapbox Gestures for Android uses portions of Android Support Library.
+
+Copyright (c) 2005-2013, The Android Open Source Project
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
 
 
 ==============================================================================
