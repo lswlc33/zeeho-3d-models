@@ -54,13 +54,13 @@
       <div><h2 id="next-title">几何面板<span class="platform-chip">Android</span><span class="next-chip">NEXT</span></h2><p>直接下载 APK 安装</p></div>
     </div>
     <div class="actions">
-      <a id="download-next" class="button primary" href="https://lswlc33.github.io/zeeho-3d-models/app/zhbnext.apk" rel="noreferrer">
+      <a id="download-next" class="button primary" href="https://zhb.xn--fiqz59cpva341l.top/app/zhbnext.apk" rel="noreferrer">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 3h2v10l3.5-3.5 1.4 1.4L12 16.8l-5.9-5.9 1.4-1.4L11 13V3ZM5 18h14v3H5v-3Z"/></svg>下载 App
       </a>
       <button id="copy-next-link" class="button tonal" type="button">复制链接</button>
     </div>
     <button id="choose-next-source" class="source" type="button" aria-haspopup="dialog" aria-controls="next-source-dialog">
-      <span>下载线路</span><span id="next-source-name" class="source-name">GitHub 官方</span>
+      <span>下载线路</span><span id="next-source-name" class="source-name">Cloudflare 线路</span>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7-1.4-1.4 5.6-5.6-5.6-5.6L9 5Z"/></svg>
     </button>
   </section>
@@ -117,7 +117,8 @@
   <h2 id="next-source-title">下载线路</h2>
   <p class="dialog-sub">next 安卓安装包的下载线路</p>
   <div class="choices plain" role="listbox" aria-label="下载线路">
-        <button class="choice" type="button" data-next-line="github"><span class="choice-body"><span class="choice-name">GitHub 官方</span></span></button>
+        <button class="choice" type="button" data-next-line="cf"><span class="choice-body"><span class="choice-name">Cloudflare 线路</span></span></button>
+    <button class="choice" type="button" data-next-line="github"><span class="choice-body"><span class="choice-name">GitHub 官方</span></span></button>
     <button class="choice" type="button" data-next-line="ghfast"><span class="choice-body"><span class="choice-name">ghfast 镜像</span></span></button>
     <button class="choice" type="button" data-next-line="ghproxy"><span class="choice-body"><span class="choice-name">gh-proxy 镜像</span></span></button>
     <button class="choice" type="button" data-next-line="jsdelivr"><span class="choice-body"><span class="choice-name">jsDelivr 镜像</span></span></button>
@@ -166,11 +167,9 @@
     ghproxy: { label: 'gh-proxy 镜像', url: 'https://gh-proxy.com/' + GH_APK },
     jsdelivr: { label: 'jsDelivr 镜像', url: 'https://cdn.jsdelivr.net/gh/lswlc33/zeeho-3d-models@main/app/zeehowebnext.apk' }
   };
-  // next 不提供 Cloudflare 线路：新版 APK 超过 Workers 静态资源 25 MiB 单文件上限，
-  // 放上去会让整个站点部署失败；其余线路只替换固定 APK 名称，不能串到旧版安装包。
+  // next 独立下载同样的五条线路，只替换固定 APK 名称，不能串到旧版安装包。
   var nextSources = {};
   Object.keys(apkSources).forEach(function (id) {
-    if (id === 'cf') return;
     nextSources[id] = { label: apkSources[id].label, url: apkSources[id].url.replace(/zeehowebnext\.apk$/, 'zhbnext.apk') };
   });
   var sourceUrls = {
@@ -189,7 +188,7 @@
     lcsign:       { name: 'lcsign',        build: function (u) { return 'loadcontroller://addsource?url=' + encodeURIComponent(u); } }
   };
   var key = 'cf', storageKey = 'zeeho.downloadSource';
-  var nextKey = 'github', nextStorageKey = 'zeeho.downloadSourceNext';
+  var nextKey = 'cf', nextStorageKey = 'zeeho.downloadSourceNext';
   var iosLine = 'cf', iosLineStorageKey = 'zeeho.downloadSourceIos';
   var link = document.getElementById('download-app');
   var copy = document.getElementById('copy-link');

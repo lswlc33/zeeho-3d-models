@@ -14,6 +14,3 @@ wrangler.toml
 node_modules/
 _work/
 
-# 新版 Android 安装包已超过 25 MiB 单文件上限（会导致整个部署失败），
-# 改由 GitHub Pages / 镜像分发，见 download.html 的新版下载线路。
-app/zhbnext.apk
