@@ -1,7 +1,7 @@
 {
   "name": "几何面板 iOS 官方源",
   "subtitle": "几何面板 iOS 客户端与最新版本更新",
-  "description": "几何面板是独立的极核电动车数据面板，提供车况、电量、骑行记录和已适配车辆设置。iOS 客户端使用 WKWebView 与原生桥，支持账号管理、面板资源更新与 iOS App 版本提示",
+  "description": "几何面板是独立的极核电动车数据面板，提供车况、电量、骑行记录、投屏导航和已适配车辆设置。",
   "message": "本软件完全免费，请勿购买和付费。\n不要从网盘等风险渠道获取该软件。\n让你关注，通过网盘下载或者转存下载的 都是骗子，请举报!\n请关注抖音作者@奶龙",
   "identifier": "io.github.lswlc33.dashboard.ios.source",
   "sourceURL": "https://zhb.xn--fiqz59cpva341l.top/app/version2.json",
@@ -9,52 +9,6 @@
   "iconURL": "https://zhb.xn--fiqz59cpva341l.top/app/icon-ios-1024.png",
   "website": "https://github.com/lswlc33/zeeho-3d-models",
   "apps": [
-    {
-      "name": "Zeeho Panel",
-      "type": "1",
-      "bundleIdentifier": "io.github.lswlc33.dashboard.ios",
-      "developerName": "lswlc33",
-      "subtitle": "极核电动车车况与骑行数据面板",
-      "localizedDescription": "几何面板是独立的极核电动车数据面板，提供车况、电量、骑行记录和已适配车辆设置。iOS 客户端使用 WKWebView 与原生桥，支持账号管理、面板资源更新与 iOS App 版本提示",
-      "iconURL": "https://zhb.xn--fiqz59cpva341l.top/app/icon-ios-1024.png",
-      "category": "utilities",
-      "version": "1.1.41",
-      "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehowebnext.ipa?sha256=f339539b2eaa2c7f3b18a34b59ef54df48e165fabb6a09d4b8df4e526bba3d22",
-      "size": 4312942,
-      "versionDate": "2026-11-25T12:43:41+00:00",
-      "versionDescription": "解决了一些已知问题。\n\n目前软件处于快速更新迭代中，请及时更新并反馈问题",
-      "lock": "0",
-      "isLanZouCloud": "0",
-      "versions": [
-        {
-          "version": "1.1.41",
-          "buildVersion": "91",
-          "date": "2026-11-25T12:43:41Z",
-          "localizedDescription": "解决了一些已知问题。\n\n目前软件处于快速更新迭代中，请及时更新并反馈问题",
-          "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehowebnext.ipa?sha256=f339539b2eaa2c7f3b18a34b59ef54df48e165fabb6a09d4b8df4e526bba3d22",
-          "size": 4312942,
-          "minOSVersion": "15.4"
-        }
-      ],
-      "appPermissions": {
-        "entitlements": [
-          "com.apple.developer.networking.HotspotConfiguration",
-          "com.apple.developer.networking.wifi-info",
-          "com.apple.security.application-groups"
-        ],
-        "privacy": {
-          "NSBluetoothAlwaysUsageDescription": "用于在打开 App 时查找附近的爱车，以及按你的操作连接车辆并读取或写入车辆数据。",
-          "NSCameraUsageDescription": "仅在你点击相机扫码或拍摄上传时使用摄像头，不会在启动时开启。",
-          "NSLocalNetworkUsageDescription": "仅在你确认后连接指定的局域网设备，发送所选文件或屏幕画面，并检查连接状态。",
-          "NSLocationAlwaysAndWhenInUseUsageDescription": "仅在你明确开启骑行记录后，允许切到后台继续记录路线；结束记录后停止获取位置。",
-          "NSLocationWhenInUseUsageDescription": "仅在你开启骑行记录时获取位置，用于绘制路线和记录距离。",
-          "NSMicrophoneUsageDescription": "仅在你点击现场录音后使用麦克风，录制你的专属车辆音效。",
-          "NSMotionUsageDescription": "仅在孪生仪表页面根据手机倾斜与晃动让仪表轻微摆动；不会记录或上传运动数据。",
-          "NSPhotoLibraryAddUsageDescription": "仅在你点击保存图片后，将面板生成的图片添加到照片；不会读取已有照片。",
-          "NSPhotoLibraryUsageDescription": "仅在你选择图片上传时使用照片选择器，不会后台读取或上传已有照片。"
-        }
-      }
-    },
     {
       "name": "几何面板",
       "type": "1",
@@ -64,47 +18,20 @@
       "localizedDescription": "几何面板是独立的极核电动车数据面板，提供车况、电量、骑行记录和已适配车辆设置。",
       "category": "public.app-category.utilities",
       "iconURL": "https://zhb.xn--fiqz59cpva341l.top/app/icon-ios-1024.png",
-      "version": "0.24.5",
-      "buildVersion": "75",
-      "versionDate": "2026-12-22T04:34:37Z",
-      "versionDescription": "调整检查更新和本地固件刷写至底部悬浮栏。\n支持编辑订阅地址和名称，保留排序与启用状态。\n优化订阅地址校验和更换地址后的清单加载。",
-      "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa?sha256=4e70ae0d8d11e25b133c0962767abfc2ded453cedaefda20a2370b5501107e8e",
-      "size": 21796843,
+      "version": "0.26.4",
+      "buildVersion": "87",
+      "versionDate": "2026-12-28T02:53:31Z",
+      "versionDescription": "修复 iOS 屏幕共享无画面和预览卡片空白。\n新增广播扩展硬件缩放和实时预览帧回传。\n新增成长中心与徽章成就面板。\n优化投屏导航页面、日志卡片与预览圆角。\n优化我的页面、帖子图片、签到与积分商城。\n支持骑行轨迹图独立显示，不受首页开关影响。\n修复 iOS 孪生仪表蓝牙连接认证与状态提示。",
+      "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa?sha256=a13ff3e3d1e484d0209e4f611b2e480db6418badeb6be8dd25890a678f05025d",
+      "size": 22665872,
       "versions": [
         {
-          "version": "0.24.5",
-          "buildVersion": "75",
-          "date": "2026-12-22T04:34:37Z",
-          "localizedDescription": "调整检查更新和本地固件刷写至底部悬浮栏。\n支持编辑订阅地址和名称，保留排序与启用状态。\n优化订阅地址校验和更换地址后的清单加载。",
-          "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa?sha256=4e70ae0d8d11e25b133c0962767abfc2ded453cedaefda20a2370b5501107e8e",
-          "size": 21796843,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.24.4",
-          "buildVersion": "74",
-          "date": "2026-12-22T03:56:17Z",
-          "localizedDescription": "优化固件更新与刷写布局，移除当前仪表版本显示。\n调整固件传输为横向进度条，修复百分比重复显示。\n优化感应解锁与 NFC 钥匙管理界面。\n支持新增壁纸时留空名称自动命名。\n优化壁纸商城预览操作栏与小组件设置。\n优化自动任务设置修改后即时保存。\n调整仪表功率上限并修复回收显示。\n优化音乐封面背景与设置响应。",
-          "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa?sha256=50456855ed8b0167a2ed6f2ef45f5eea19e47ec69f236298010494800701e857",
-          "size": 21793285,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.24.1",
-          "buildVersion": "71",
-          "date": "2026-12-21T08:26:21Z",
-          "localizedDescription": "优化 CarPlay 预览加载和恢复。\n调整实时活动信息展示。\n优化停车地图定位与缩放。\n修复下拉刷新卡住的问题。\n完善应用日志和缓存展示。\n支持导出 OTA、投屏和 CarPlay 日志。",
-          "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa?sha256=c84075b1d97593a7c2da48cd00f7c62d0aa440c152c6de260bda6bc99ec42c35",
-          "size": 21615194,
-          "minOSVersion": "15.0"
-        },
-        {
-          "version": "0.22.0",
-          "buildVersion": "65",
-          "date": "2026-12-13T17:40:35Z",
-          "localizedDescription": "新增车机互联投屏页与 CarPlay 启停。\n新增今日任务快捷指令与灵动岛三态。\n优化我的页面任务入口与独立刷新保存。\n优化轨迹回放地图渲染与缩放。\n修复积分商城商品图片无法显示。",
-          "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa?sha256=b0c90e357e811b621727e5a5078add9041ad05c5fa2c701dd04e611b7a8c77f4",
-          "size": 21368167,
+          "version": "0.26.4",
+          "buildVersion": "87",
+          "date": "2026-12-28T02:53:31Z",
+          "localizedDescription": "修复 iOS 屏幕共享无画面和预览卡片空白。\n新增广播扩展硬件缩放和实时预览帧回传。\n新增成长中心与徽章成就面板。\n优化投屏导航页面、日志卡片与预览圆角。\n优化我的页面、帖子图片、签到与积分商城。\n支持骑行轨迹图独立显示，不受首页开关影响。\n修复 iOS 孪生仪表蓝牙连接认证与状态提示。",
+          "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa?sha256=a13ff3e3d1e484d0209e4f611b2e480db6418badeb6be8dd25890a678f05025d",
+          "size": 22665872,
           "minOSVersion": "15.0"
         }
       ]
