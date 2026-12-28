@@ -18,13 +18,22 @@
       "localizedDescription": "几何面板是独立的极核电动车数据面板，提供车况、电量、骑行记录和已适配车辆设置。",
       "category": "public.app-category.utilities",
       "iconURL": "https://zhb.xn--fiqz59cpva341l.top/app/icon-ios-1024.png",
-      "version": "0.26.4",
-      "buildVersion": "87",
-      "versionDate": "2026-12-28T02:53:31Z",
-      "versionDescription": "修复 iOS 屏幕共享无画面和预览卡片空白。\n新增广播扩展硬件缩放和实时预览帧回传。\n新增成长中心与徽章成就面板。\n优化投屏导航页面、日志卡片与预览圆角。\n优化我的页面、帖子图片、签到与积分商城。\n支持骑行轨迹图独立显示，不受首页开关影响。\n修复 iOS 孪生仪表蓝牙连接认证与状态提示。",
-      "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa?sha256=a13ff3e3d1e484d0209e4f611b2e480db6418badeb6be8dd25890a678f05025d",
-      "size": 22665872,
+      "version": "0.26.5",
+      "buildVersion": "88",
+      "versionDate": "2026-12-28T05:40:43Z",
+      "versionDescription": "修复 iOS App 本体版本号未随正式版同步的问题。\n修复 iOS 孪生仪表蓝牙分片写入、服务通道与断连竞态。\n补齐 iOS 车辆外设蓝牙 BMS 协议轮询与遥测解码。\n优化投屏导航界面、全屏预览与日志可读性。\n修复个人主页、帖子图片、签到日历与商城细节。",
+      "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa?sha256=dc884b1faf99ebffa41443d9e98faec505feb72e6d9254550e926e9f4901bafe",
+      "size": 22735404,
       "versions": [
+        {
+          "version": "0.26.5",
+          "buildVersion": "88",
+          "date": "2026-12-28T05:40:43Z",
+          "localizedDescription": "修复 iOS App 本体版本号未随正式版同步的问题。\n修复 iOS 孪生仪表蓝牙分片写入、服务通道与断连竞态。\n补齐 iOS 车辆外设蓝牙 BMS 协议轮询与遥测解码。\n优化投屏导航界面、全屏预览与日志可读性。\n修复个人主页、帖子图片、签到日历与商城细节。",
+          "downloadURL": "https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa?sha256=dc884b1faf99ebffa41443d9e98faec505feb72e6d9254550e926e9f4901bafe",
+          "size": 22735404,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.26.4",
           "buildVersion": "87",
