@@ -173,11 +173,11 @@
     nextSources[id] = { label: apkSources[id].label, url: apkSources[id].url.replace(/zeehowebnext\.apk$/, 'zhbnext.apk') };
   });
   var sourceUrls = {
-    cf: { label: 'Cloudflare 线路', url: 'https://zhb.xn--fiqz59cpva341l.top/app/version2.json', ipa: 'https://zhb.xn--fiqz59cpva341l.top/app/zeehowebnext.ipa' },
-    github: { label: 'GitHub 官方', url: GH_SRC, ipa: 'https://lswlc33.github.io/zeeho-3d-models/app/zeehowebnext.ipa' },
-    ghfast: { label: 'ghfast 镜像', url: 'https://ghfast.top/' + GH_SRC, ipa: 'https://ghfast.top/https://lswlc33.github.io/zeeho-3d-models/app/zeehowebnext.ipa' },
-    ghproxy: { label: 'gh-proxy 镜像', url: 'https://gh-proxy.com/' + GH_SRC, ipa: 'https://gh-proxy.com/https://lswlc33.github.io/zeeho-3d-models/app/zeehowebnext.ipa' },
-    jsdelivr: { label: 'jsDelivr 镜像', url: 'https://cdn.jsdelivr.net/gh/lswlc33/zeeho-3d-models@main/app/version2.json', ipa: 'https://cdn.jsdelivr.net/gh/lswlc33/zeeho-3d-models@main/app/zeehowebnext.ipa' }
+    cf: { label: 'Cloudflare 线路', url: 'https://zhb.xn--fiqz59cpva341l.top/app/version2.json', ipa: 'https://zhb.xn--fiqz59cpva341l.top/app/zeehocoui-ios.ipa' },
+    github: { label: 'GitHub 官方', url: GH_SRC, ipa: 'https://lswlc33.github.io/zeeho-3d-models/app/zeehocoui-ios.ipa' },
+    ghfast: { label: 'ghfast 镜像', url: 'https://ghfast.top/' + GH_SRC, ipa: 'https://ghfast.top/https://lswlc33.github.io/zeeho-3d-models/app/zeehocoui-ios.ipa' },
+    ghproxy: { label: 'gh-proxy 镜像', url: 'https://gh-proxy.com/' + GH_SRC, ipa: 'https://gh-proxy.com/https://lswlc33.github.io/zeeho-3d-models/app/zeehocoui-ios.ipa' },
+    jsdelivr: { label: 'jsDelivr 镜像', url: 'https://cdn.jsdelivr.net/gh/lswlc33/zeeho-3d-models@main/app/version2.json', ipa: 'https://cdn.jsdelivr.net/gh/lswlc33/zeeho-3d-models@main/app/zeehocoui-ios.ipa' }
   };
   var signers = {
     altstore:     { name: 'AltStore',      build: function (u) { return 'altstore://source?url=' + encodeURIComponent(u); } },
